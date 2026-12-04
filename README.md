@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Twinklekumari2/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0151-reverse-words-in-a-string](https://github.com/Twinklekumari2/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0295-find-median-from-data-stream](https://github.com/Twinklekumari2/Leetcode/tree/master/0295-find-median-from-data-stream) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Twinklekumari2/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Design
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Twinklekumari2/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Twinklekumari2/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Twinklekumari2/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Twinklekumari2/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
