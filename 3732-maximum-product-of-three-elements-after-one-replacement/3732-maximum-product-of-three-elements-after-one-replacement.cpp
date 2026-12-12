@@ -1,7 +1,7 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        long long max1 = INT_MIN, max2 = INT_MIN;
+        long long max1 = 0, max2 = 0;
         int n = nums.size();
         for(int i = 0; i < n; i++){
             if(max1 < abs(nums[i])){
